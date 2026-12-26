@@ -1,0 +1,32 @@
+{
+  "C101": {
+    "customer_name": "Rahul Sharma",
+    "age": 28,
+    "city": "Pune",
+    "gender": "Male"
+  },
+  "C102": {
+    "customer_name": "Priya Patil",
+    "age": 25,
+    "city": "Mumbai",
+    "gender": "Female"
+  },
+  "C103": {
+    "customer_name": "Amit Verma",
+    "age": 32,
+    "city": "Delhi",
+    "gender": "Male"
+  },
+  "C104": {
+    "customer_name": "Sneha Joshi",
+    "age": 29,
+    "city": "Nashik",
+    "gender": "Female"
+  },
+  "C105": {
+    "customer_name": "Karan Mehta",
+    "age": 35,
+    "city": "Bangalore",
+    "gender": "Male"
+  }
+}
